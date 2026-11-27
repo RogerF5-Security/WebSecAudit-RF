@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Salidas y evidencias de auditoria (pueden contener datos de cliente)
+data/logs/
+data/reports/
+outputs/
+output_*/
+*.log
+
+# Objetivos y secretos
+targets.txt
+urls.txt
+*.env
+.env
+credentials*
+*.pem
+*.key
+
+# Mantener wordlists y plantillas de ejemplo
+!data/wordlists/
+!*.example
